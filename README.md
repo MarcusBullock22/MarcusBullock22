@@ -1,31 +1,52 @@
-# Marcus Bullock
+![Marcus Bullock • Principal Data Engineer](assets/platform.svg)
 
-**Principal Data Engineer at Maximus** · [Portfolio](https://marcusportfolio-six.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marcusbullock12/)
+<p align="center">
+  <a href="https://marcusportfolio-six.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/marcusbullock12/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://marcusportfolio-six.vercel.app/documents/Bullock_Credit_Risk_Capstone.pdf"><strong>Research paper ↗</strong></a>
+</p>
 
-I build shared data platforms for defense teams. One of the hardest parts is deciding which source to trust when two systems disagree about the same record.
+I started out building software. These days, I spend a lot of time figuring out why five applications have five different answers to the same question.
 
-I work with domain experts and application teams to define who owns each field, how records match across systems, and what happens when a source changes. I turn those decisions into PostgreSQL schemas, migration checks, and APIs.
+At **Maximus**, I help defense teams build a shared data platform. I work with the people who know the data and the engineers who use it to decide which records to trust, how systems should exchange them, and how to move off legacy tools without losing years of history.
 
-## Engineering decisions
+**I’m always looking for ways to cut runtimes.** Sometimes that means rewriting a query. Other times, it means asking why every API request repeats a calculation we could run once when the data changes.
 
-- **What belongs in the request path?** I cut a geospatial lookup from **7.8 seconds to about 400 ms** by preparing frequently requested data ahead of time. The Go API queries prepared Parquet data with DuckDB.
-- **How do we know a migration is complete?** I check source and destination records for missing IDs, duplicates, and broken relationships. A matching row count can hide a missing record and a duplicate.
-- **Can another team use the data without learning the source system?** I document field ownership and dependencies alongside shared models so application teams can trace a value back to its source.
+## What I work on
 
-## Selected public work
+| Area | How I approach it |
+| :--- | :--- |
+| **Architecture** | Define shared schemas and field ownership so teams can change vendors without rebuilding every application. |
+| **Migrations** | Reconcile IDs and relationships alongside row counts. One duplicate can hide one missing record. |
+| **Performance** | Trace slow requests through the API, query, and storage layers. Measure the change against the same workload. |
+| **Applied ML** | Work out how many false alarms a team will investigate for every real issue a model catches. |
 
-| Project | What to look for |
-| --- | --- |
-| [AI Data Quality Monitor](https://github.com/MarcusBullock22/Python/tree/main/AIDataQualityMvp) · [Live demo](https://python-nexcayvkimedufvc96bgrk.streamlit.app/) | An Isolation Forest flags unusual transactions. Ten planted anomalies make it possible to count missed cases and false alarms separately. |
-| [Retail margin reporting](https://github.com/MarcusBullock22/SQL/blob/main/SQL%20Queries/AnalysisReport.sql) | A T-SQL report reconciles sales, layaways, repairs, and cash movements using a store’s local reporting dates. |
-| [Search and rescue dashboard](https://github.com/MarcusBullock22/SNHU/tree/master/CS-340/Marcus_Bullock_Project2_CS340) | A Python data access layer connects MongoDB shelter records to a Dash interface for filtering dogs by rescue specialty. |
+**Languages** &nbsp; `Go` `Python` `SQL` `C#`  
+**Data systems** &nbsp; `PostgreSQL` `DuckDB` `Parquet` `Databricks` `SQL Server`  
+**Infrastructure** &nbsp; `Azure` `S3` `Docker` `GitLab CI/CD`
+
+## Selected projects
+
+### [AI Data Quality Monitor](https://github.com/MarcusBullock22/Python/tree/main/AIDataQualityMvp) &nbsp; · &nbsp; [Try the demo ↗](https://python-nexcayvkimedufvc96bgrk.streamlit.app/)
+
+I planted 10 unusual transactions among 500 ordinary ones and used Isolation Forest to flag suspicious records. The dashboard lets you inspect what the model caught, what it missed, and how much extra review it created.
+
+[**Retail margin reporting**](https://github.com/MarcusBullock22/SQL/blob/main/SQL%20Queries/AnalysisReport.sql) &nbsp; `T-SQL`  
+Reconcile sales, repairs, layaways, and cash movements against a store’s local business day, even when the database stores timestamps in UTC.
+
+[**Search and rescue dashboard**](https://github.com/MarcusBullock22/SNHU/tree/master/CS-340/Marcus_Bullock_Project2_CS340) &nbsp; `MongoDB` `Dash`  
+Filter shelter records to find dogs suited to water rescue, wilderness searches, or disaster response.
 
 ## Research
 
-[**Interpretable Credit Default Prediction** · Read the paper (PDF)](https://marcusportfolio-six.vercel.app/documents/Bullock_Credit_Risk_Capstone.pdf)
+**How much work does a model create for the person reviewing its predictions?**
 
-For my M.S. in Data Analytics at Southern New Hampshire University, I studied how credit risk models affect human review workloads. My original model caught 46 of 55 defaults and also flagged 58 borrowers who repaid. In a separate Python analysis, I selected a decision threshold before evaluating the model on 200 independent cases.
+My original credit risk model caught **46 of 55 defaults**. It also flagged **58 borrowers who repaid**. That second number is why I revisited the decision threshold in Python and tested the revised approach on 200 independent cases.
+
+[Read my M.S. in Data Analytics capstone (PDF) ↗](https://marcusportfolio-six.vercel.app/documents/Bullock_Credit_Risk_Capstone.pdf) · Southern New Hampshire University
 
 ---
 
-Outside work, I brought [a Flash game my team made in 2013](https://github.com/MarcusBullock22/Game-Creations/tree/master/Jordans_Reworked) back to life in the browser. [Play All Along the Jordans](https://marcusportfolio-six.vercel.app/games/jordans/index.html).
+**One more migration.** In 2013, my team made a Flash game about a guy chasing down his stolen Jordans. Years later, I brought the original sprites and dialogue back to life in the browser.
+
+[Play All Along the Jordans ↗](https://marcusportfolio-six.vercel.app/games/jordans/index.html) &nbsp; · &nbsp; [See the code](https://github.com/MarcusBullock22/Game-Creations/tree/master/Jordans_Reworked)
