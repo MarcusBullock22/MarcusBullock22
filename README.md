@@ -25,17 +25,25 @@ At **Maximus**, I help defense teams build a shared data platform. I work with t
 **Data systems** &nbsp; `PostgreSQL` `DuckDB` `Parquet` `Databricks` `SQL Server`  
 **Infrastructure** &nbsp; `Azure` `S3` `Docker` `GitLab CI/CD`
 
-## Selected projects
+## Projects you can run
 
-### [AI Data Quality Monitor](https://github.com/MarcusBullock22/Python/tree/main/AIDataQualityMvp) &nbsp; · &nbsp; [Try the demo ↗](https://python-nexcayvkimedufvc96bgrk.streamlit.app/)
+### [Retail Delta Lakehouse](https://github.com/MarcusBullock22/retail-delta-lakehouse) &nbsp; · &nbsp; [Integration tests](https://github.com/MarcusBullock22/retail-delta-lakehouse/actions/workflows/delta-integration.yml)
 
-I planted 10 unusual transactions among 500 ordinary ones and used Isolation Forest to flag suspicious records. The dashboard lets you inspect what the model caught, what it missed, and how much extra review it created.
+**Can you recover yesterday’s numbers after a bad load?** The recovery test starts with $107.50 in sales, adds a field, replaces the dataset with a single $60 order, then restores the original schema and total. You can run the whole exercise with local PySpark and Delta Lake.
 
-[**Retail margin reporting**](https://github.com/MarcusBullock22/SQL/blob/main/SQL%20Queries/AnalysisReport.sql) &nbsp; `T-SQL`  
-Reconcile sales, repairs, layaways, and cash movements against a store’s local business day, even when the database stores timestamps in UTC.
+### [Folio](https://github.com/MarcusBullock22/folio-scholarships) &nbsp; · &nbsp; [Explore the guest demo ↗](https://folio-web-production-5e6b4bf9.up.railway.app/demo)
 
-[**Search and rescue dashboard**](https://github.com/MarcusBullock22/SNHU/tree/master/CS-340/Marcus_Bullock_Project2_CS340) &nbsp; `MongoDB` `Dash`  
-Filter shelter records to find dogs suited to water rescue, wilderness searches, or disaster response.
+**What happens when four workers try to refresh the same feed?** PostgreSQL lets one claim the refresh window. The other three skip the request. Visitors can still search the last successful import while the next one runs.
+
+### [Transaction Anomaly Monitor](https://github.com/MarcusBullock22/transaction-anomaly-monitor) &nbsp; · &nbsp; [Try the dashboard ↗](https://python-nexcayvkimedufvc96bgrk.streamlit.app/)
+
+I planted 10 unusual transactions among 500 ordinary ones. The dashboard shows which records an Isolation Forest flagged, which it missed and how many ordinary transactions a reviewer would have to inspect.
+
+| More engineering work | What to look for |
+| :--- | :--- |
+| [Retail SQL Analytics](https://github.com/MarcusBullock22/retail-sql-analytics) | Reconciling margin and cash across local business days when timestamps are stored in UTC. |
+| [GE Ledger](https://github.com/MarcusBullock22/ge-ledger) · [Demo ↗](https://marcusbullock22-python-runescapeitemmerchermain-usrsts.streamlit.app/) | Benchmarking an LSTM against the last observed price and sharing cached market history across visitors. |
+| [Guild Raid Coordinator](https://github.com/MarcusBullock22/guild-raid-coordinator) | Managing roles, signups and capacity through a Discord bot backed by SQLite. |
 
 ## Research
 
