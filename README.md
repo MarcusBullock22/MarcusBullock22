@@ -57,4 +57,4 @@ My original credit risk model caught **46 of 55 defaults**. It also flagged **58
 
 **One more migration.** In 2013, my team made a Flash game about a guy chasing down his stolen Jordans. Years later, I brought the original sprites and dialogue back to life in the browser.
 
-[Play All Along the Jordans ↗](https://marcusportfolio-six.vercel.app/games/jordans/index.html) &nbsp; · &nbsp; [See the code](https://github.com/MarcusBullock22/Game-Creations/tree/master/Jordans_Reworked)
+[Play All Along the Jordans ↗](https://marcusportfolio-six.vercel.app/games/jordans/index.html) &nbsp; · &nbsp; [See the code](https://github.com/MarcusBullock22/game-development-archive/tree/master/Jordans_Reworked)
