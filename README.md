@@ -1,7 +1,7 @@
 ![Marcus Bullock • Principal Data Engineer](assets/platform.svg)
 
 <p align="center">
-  <a href="https://marcusportfolio-six.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://marcusportfolio-six.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/MarcusBullock22/engineering-portfolio">Portfolio source</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/marcusbullock12/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://marcusportfolio-six.vercel.app/documents/Bullock_Credit_Risk_Capstone.pdf"><strong>Research paper ↗</strong></a>
 </p>
@@ -57,4 +57,4 @@ My original credit risk model caught **46 of 55 defaults**. It also flagged **58
 
 **One more migration.** In 2013, my team made a Flash game about a guy chasing down his stolen Jordans. Years later, I brought the original sprites and dialogue back to life in the browser.
 
-[Play All Along the Jordans ↗](https://marcusportfolio-six.vercel.app/games/jordans/index.html) &nbsp; · &nbsp; [See the code](https://github.com/MarcusBullock22/game-development-archive/tree/master/Jordans_Reworked)
+[Play All Along the Jordans ↗](https://marcusportfolio-six.vercel.app/games/jordans/index.html) &nbsp; · &nbsp; [See the code](https://github.com/MarcusBullock22/all-along-the-jordans)
