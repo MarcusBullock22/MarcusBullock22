@@ -35,14 +35,14 @@ At **Maximus**, I help defense teams build a shared data platform. I work with t
 
 **What happens when four workers try to refresh the same feed?** PostgreSQL lets one claim the refresh window. The other three skip the request. Visitors can still search the last successful import while the next one runs.
 
-### [Transaction Anomaly Monitor](https://github.com/MarcusBullock22/transaction-anomaly-monitor) &nbsp; · &nbsp; [Try the dashboard ↗](https://python-nexcayvkimedufvc96bgrk.streamlit.app/)
+### [Transaction Anomaly Monitor](https://github.com/MarcusBullock22/transaction-anomaly-monitor) &nbsp; · &nbsp; [Try the dashboard ↗](https://transaction-anomaly-monitor.streamlit.app/)
 
 I planted 10 unusual transactions among 500 ordinary ones. The dashboard shows which records an Isolation Forest flagged, which it missed and how many ordinary transactions a reviewer would have to inspect.
 
 | More engineering work | What to look for |
 | :--- | :--- |
 | [Retail SQL Analytics](https://github.com/MarcusBullock22/retail-sql-analytics) | Reconciling margin and cash across local business days when timestamps are stored in UTC. |
-| [GE Ledger](https://github.com/MarcusBullock22/ge-ledger) · [Demo ↗](https://marcusbullock22-python-runescapeitemmerchermain-usrsts.streamlit.app/) | Benchmarking an LSTM against the last observed price and sharing cached market history across visitors. |
+| [GE Ledger](https://github.com/MarcusBullock22/ge-ledger) · [Demo ↗](https://ge-ledger.streamlit.app/) | Benchmarking an LSTM against the last observed price and sharing cached market history across visitors. |
 | [Guild Raid Coordinator](https://github.com/MarcusBullock22/guild-raid-coordinator) | Managing roles, signups and capacity through a Discord bot backed by SQLite. |
 
 ## Research
