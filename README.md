@@ -21,23 +21,29 @@ At **Maximus**, I help defense teams build a shared data platform. I work with t
 | **Performance** | Trace slow requests through the API, query, and storage layers. Measure the change against the same workload. |
 | **Applied ML** | Work out how many false alarms a team will investigate for every real issue a model catches. |
 
-**Languages** &nbsp; `Go` `Python` `SQL` `C#`  
+**Languages** &nbsp; `Go` `Python` `SQL` `C#` `Rust` `JavaScript`  
 **Data systems** &nbsp; `PostgreSQL` `DuckDB` `Parquet` `Databricks` `SQL Server`  
 **Infrastructure** &nbsp; `Azure` `S3` `Docker` `GitLab CI/CD`
 
 ## Projects you can run
 
+### [MAI · AI Personal Assistant](https://github.com/MarcusBullock22/mai-ai-assistant) &nbsp; · &nbsp; [Talk to Mai ↗](https://marcusportfolio-six.vercel.app/mai/index.html) &nbsp; · &nbsp; [Architecture](https://github.com/MarcusBullock22/mai-ai-assistant/blob/main/ARCHITECTURE.md)
+
+**What should a voice assistant be allowed to change?** I built MAI so you can review a proposed action before it touches your data. Try “Book 45 minutes” in the browser demo. Mai finds the first opening in a fictional calendar. Confirm it, then ask “What’s on my schedule?” to see where the meeting fits.
+
+The browser handles scheduling, reminders and memory without an API key. The Windows demo uses Rust and Tauri to add optional OpenAI replies. Model output can’t run commands or approve changes.
+
 ### [Retail Delta Lakehouse](https://github.com/MarcusBullock22/retail-delta-lakehouse) &nbsp; · &nbsp; [Integration tests](https://github.com/MarcusBullock22/retail-delta-lakehouse/actions/workflows/delta-integration.yml)
 
 **Can you recover yesterday’s numbers after a bad load?** The recovery test starts with $107.50 in sales, adds a field, replaces the dataset with a single $60 order, then restores the original schema and total. You can run the whole exercise with local PySpark and Delta Lake.
 
-### [Folio](https://github.com/MarcusBullock22/folio-scholarships) &nbsp; · &nbsp; [Explore the guest demo ↗](https://folio-web-production-5e6b4bf9.up.railway.app/demo)
-
-**What happens when four workers try to refresh the same feed?** PostgreSQL lets one claim the refresh window. The other three skip the request. Visitors can still search the last successful import while the next one runs.
-
 ### [Transaction Anomaly Monitor](https://github.com/MarcusBullock22/transaction-anomaly-monitor) &nbsp; · &nbsp; [Try the dashboard ↗](https://transaction-anomaly-monitor.streamlit.app/)
 
 I planted 10 unusual transactions among 500 ordinary ones. The dashboard shows which records an Isolation Forest flagged, which it missed and how many ordinary transactions a reviewer would have to inspect.
+
+### [Folio](https://github.com/MarcusBullock22/folio-scholarships) &nbsp; · &nbsp; [Explore the guest demo ↗](https://folio-web-production-5e6b4bf9.up.railway.app/demo)
+
+**What happens when four workers try to refresh the same feed?** PostgreSQL lets one claim the refresh window. The other three skip the request. Visitors can still search the last successful import while the next one runs.
 
 | More engineering work | What to look for |
 | :--- | :--- |
